@@ -1,31 +1,150 @@
-<br />
 <div align="center">
-  <img src="./my-avatar.png" width="250px" />
+  <img src="./my-avatar.png" width="250px" alt="Israel Akinoso's avatar" />
 </div>
 
-
-<br />
-<h1 align="center">Hello there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif"
-    width="30px">, I'm Israel</h1>
-<h3 align="center">A Full Stack Developer with a passion for building web applications.</h3>
-<br />
 <br />
 
-## 🙋‍♂️ About Me
+<h1 align="center">
+  Hello there
+  <img
+    src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif"
+    width="30px"
+    alt="👋"
+  />,
+  I'm Israel
+</h1>
 
-- 👨‍🎓 I am a software engineer and fullstack web developer
+<h3 align="center">
+  Software Engineer · Full-Stack Developer
+</h3>
 
-- 📕 I am currently building software with TypeScript, ReactJS, Node.js and Express and learning new paradigms like system design and it's importance.
+<p align="center">
+  I turn ideas into APIs, web applications, developer tools, and digital
+  experiences—and I enjoy the journey from “what if?” to “it's live!”
+</p>
 
-- 😊 I am looking for help with open source projects, hackathons, internships, and entry-level opportunities.
+<p align="center">
+  <a href="https://israelakinoso.com/">Portfolio</a> •
+  <a href="https://israelakinoso.com/projects">Projects</a> •
+  <a href="https://www.linkedin.com/in/israel-akinoso/">LinkedIn</a> •
+  <a href="mailto:akinosoissy@gmail.com">Email</a>
+</p>
 
-- 💼 Job interests: Software Engineer, Fullstack Devloper, Frontend Developer, Backend Developer.
-
-- 📫 How to reach me **akinosoissy@gmail.com**
 <br />
+
+## 🙋‍♂️ A little about me
+
+- 🛠️ I build full-stack products, with a growing focus on backend systems,
+  APIs, data modelling, and developer experience.
+- 🐍 I work with Python, Django, Django REST Framework, PostgreSQL,
+  JavaScript, TypeScript, React, Next.js, Node.js, and Express.
+- 🚀 I enjoy taking projects beyond the demo: testing, documentation,
+  deployment, accessibility, and the little details that make software
+  pleasant to use.
+- 👨‍🏫 I also enjoy teaching, collaborating, and explaining how things work.
+- 🌍 I'm originally from Nigeria and currently based in London.
+- 🎯 My work ranges from finance tools and food-ordering platforms to
+  educational websites and an API about Greek gods.
+
 <br />
 
-## 🚀 Languages and Tools:
+## ✨ Some things I've built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔱 [Riordanverse API](https://github.com/devisreal/Riordanverse-API)
+
+An unofficial REST API for Percy Jackson and the wider Riordanverse, with
+curated data, API-key authentication, interactive documentation, seed
+tooling, tests, and production infrastructure.
+
+**Python · Django REST Framework · PostgreSQL · Redis · Docker**
+
+[Live API](https://riordanverse.cc/) ·
+[Developer guide](https://riordanverse.cc/getting-started/) ·
+[GitHub](https://github.com/devisreal/Riordanverse-API)
+
+</td>
+<td width="50%" valign="top">
+
+### 💰 [Budget Warden](https://github.com/devisreal/BudgetWarden)
+
+A personal-finance application for tracking recurring expenses,
+subscriptions, and bills, originally built as a BrainStation project.
+
+**React · Node.js · Express · PostgreSQL · Tailwind CSS**
+
+[Live project](https://budget-warden.vercel.app/) ·
+[GitHub](https://github.com/devisreal/BudgetWarden)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 📊 [Revolut Recap](https://github.com/devisreal/industry-project-revolut)
+
+A 24-hour hackathon project built with Team Revolutionize. It generates
+monthly spending summaries and personalized insights from transaction data.
+
+**React · Node.js · Express · MySQL · Sass**
+
+[Live project](https://revolutinize.netlify.app/) ·
+[GitHub](https://github.com/devisreal/industry-project-revolut)
+
+</td>
+<td width="50%" valign="top">
+
+### 🍽️ [Tasty Tracks](https://github.com/devisreal/TastyTracks)
+
+My Middlesex University final-year project: a full-stack food-ordering
+platform for discovering local restaurants and placing orders.
+
+**Next.js · Django REST Framework · PostgreSQL · Tailwind CSS**
+
+[Live project](https://tastytracks.vercel.app/) ·
+[GitHub](https://github.com/devisreal/TastyTracks)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ✍️ [Creative Pen](https://github.com/devisreal/Creative-Pen)
+
+A full-featured Django blogging platform for creating, managing, and
+exploring published content.
+
+**Python · Django · PostgreSQL · Bootstrap**
+
+[Live project](https://creative-pen.onrender.com/) ·
+[GitHub](https://github.com/devisreal/Creative-Pen)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏫 Education and client websites
+
+I've also delivered public-facing websites for
+[Aptech Ota](https://aptech-ota.com.ng/),
+[Aptech Akowonjo](https://www.aptechakowonjo.com.ng/), and
+[Adexbit's Tech Fusion Hub](https://adex-bit.vercel.app/).
+
+**React · JavaScript · Tailwind CSS**
+
+[See all of my projects](https://israelakinoso.com/projects)
+
+</td>
+</tr>
+</table>
+
+<br />
+
+## 🚀 Languages and tools
 
 <p align="left">
   <a href="https://www.w3.org/html/" target="_blank"> <img src="https://img.icons8.com/color/40/000000/html-5.png" />
@@ -49,8 +168,9 @@
   </a>
 </p>
 
-<!-- [![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#)  [![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#) [![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#) [![Nodejs Badge](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#) [![GraphQL Badge](https://img.shields.io/badge/-GraphQl-e535ab?style=for-the-badge&labelColor=black&logo=node.js&logoColor=e535ab)](#) -->
 <br />
+
+## 🔥 Still shipping
 
 <p>
   <a href="https://github.com/devisreal">
@@ -60,11 +180,8 @@
 </p>
 
 <br />
-<br />
 
-## 📊 My Github Stats
-
-<br />
+## 📊 My GitHub stats
 
 <table border="0" cellspacing="" cellpadding="">
   <td border="0">
@@ -81,24 +198,24 @@
   </td>
 <table>
 <br />
-<br />
-<b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
+
+> **Note:** Top Languages measures the languages present in my public
+> repositories—not my experience or skill level.
 
 <br />
 
-<!-- [![trophy](https://github-profile-trophy.vercel.app/?username=devisreal)](https://github.com/ryo-ma/github-profile-trophy) -->
-<br />
-<br />
+## 🤝 Let's connect
 
-## Connect with me:
+Have a project idea, an interesting API problem, or something worth
+building together? Say hello.
 
 <p align="left">
 
   <a href="https://www.linkedin.com/in/israel-akinoso"><img
     src="https://img.icons8.com/fluent/40/000000/linkedin.png" /></a>
-  <a href="https://x.com/devisrael_"><img src="https://img.icons8.com/fluent/40/000000/twitter.png" /></a>
-  <a href="https://www.instagram.com/devisrael_/"><img
-      src="https://img.icons8.com/fluent/40/000000/instagram-new.png" /></a>
-  <a href="https://dev.to/devisrael">
-    <img src="https://img.icons8.com/color/40/000000/link.png" /></a>
+  <a href="https://x.com/devisrael_"><img src="https://img.icons8.com/?size=40&id=YfCbGWCWcuar&format=png&color=ffffff" /></a>
+  <a href="mailto:hi@israelakinoso.com">
+    <img src="https://img.icons8.com/?size=40&id=jicLxt1sA2qa&format=png&color=ffffff" /></a>
+
 </p>
+
